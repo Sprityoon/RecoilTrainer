@@ -1,0 +1,6 @@
+{
+  "name": "총기 반동제어 시뮬레이터",
+  "description": "배틀그라운드 스타일의 수직 및 좌우 총기 반동을 연습하고 테스트할 수 있는 고정밀 반동 제어 시뮬레이터입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
